@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">UP_02</string>
+    <string name="email">E-mail</string>
+    <string name="email_hint">you@example.com</string>
+    <string name="enter">Войти</string>
+    <string name="password">Пароль</string>
+    <string name="yourpassword">Ваш пароль</string>
+    <string name="chating">Обсуждения</string>
+    <string name="favourites">Избранное</string>
+</resources>
